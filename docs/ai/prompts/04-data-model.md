@@ -26,3 +26,8 @@ Selected prompts; key decisions only.
 **Prompt:** "for all index names follow this rule: country_code_asc_salary_minor_asc is a better name instead of English descriptions"
 **Outcome:** every index renamed to its columns and sort directions, with `_unique` and `_trgm` suffixes.
 **My decision:** index names describe exactly what they cover, so a query plan is readable without opening the schema.
+
+### 5. Money rules and seed data
+**Prompt:** "continue with the money rules and the seed data spec, then I will verify the logic"
+**Outcome:** `money-rules.md` (storage, API format, validation, USD conversion, aggregation, sorting, display) and `seed-data.md` (5 countries with fixed rates, 7 departments and 20 job titles by level, salary ranges per country, deterministic generation, re-runnable inserts, automated checks).
+**My decision:** accepted both; the API also rejects salary sorting without a country filter, so the rule doesn't depend on the UI.
