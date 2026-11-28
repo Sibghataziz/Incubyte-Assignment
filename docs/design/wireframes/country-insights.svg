@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="790" viewBox="0 0 1280 790" font-family="Inter, 'Segoe UI', Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Wireframe: Country insights</title>
+<rect width="1280" height="790" fill="#ffffff"/>
+<rect x="0" y="0" width="1280" height="56" rx="0" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text x="28" y="35" font-size="18" fill="#ffffff" font-weight="700" text-anchor="start">ACME Salary</text>
+<text x="200" y="35" font-size="14" fill="#9ca3af" font-weight="400" text-anchor="start">Dashboard</text>
+<text x="330" y="35" font-size="14" fill="#9ca3af" font-weight="400" text-anchor="start">Employees</text>
+<text x="460" y="35" font-size="14" fill="#ffffff" font-weight="600" text-anchor="start">Insights</text>
+<line x1="460" y1="52" x2="525.6" y2="52" stroke="#ffffff" stroke-width="3"/>
+<text x="1252" y="35" font-size="13" fill="#9ca3af" font-weight="400" text-anchor="end">HR Manager</text>
+<text x="40" y="92" font-size="13" fill="#6b7280" font-weight="400" text-anchor="start">Insights  ›  India</text>
+<text x="40" y="126" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">India</text>
+<text x="118" y="126" font-size="14" fill="#6b7280" font-weight="400" text-anchor="start">· INR · active employees only</text>
+<rect x="1020" y="100" width="220" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="1032" y="122" font-size="13" fill="#6b7280" font-weight="400" text-anchor="start">Switch country: India</text>
+<text x="1222" y="122" font-size="13" fill="#6b7280" font-weight="400" text-anchor="start">▾</text>
+<rect x="40.0" y="150" width="224.0" height="92" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="58.0" y="180" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">HEADCOUNT</text>
+<text x="58.0" y="212" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">3,104</text>
+<rect x="284.0" y="150" width="224.0" height="92" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="302.0" y="180" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">MINIMUM</text>
+<text x="302.0" y="212" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">₹4,20,000</text>
+<rect x="528.0" y="150" width="224.0" height="92" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="546.0" y="180" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">MEDIAN</text>
+<text x="546.0" y="212" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">₹14,20,000</text>
+<rect x="772.0" y="150" width="224.0" height="92" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="790.0" y="180" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">AVERAGE</text>
+<text x="790.0" y="212" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">₹16,85,000</text>
+<rect x="1016.0" y="150" width="224.0" height="92" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="1034.0" y="180" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">MAXIMUM</text>
+<text x="1034.0" y="212" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">₹78,00,000</text>
+<text x="40" y="296" font-size="16" fill="#1f2937" font-weight="700" text-anchor="start">Breakdown</text>
+<rect x="160" y="276" width="240" height="32" rx="6" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
+<rect x="162" y="278" width="118" height="28" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+<text x="221" y="297" font-size="13" fill="#2563eb" font-weight="600" text-anchor="middle">Job title</text>
+<text x="340" y="297" font-size="13" fill="#6b7280" font-weight="400" text-anchor="middle">Department</text>
+<rect x="40" y="324" width="1200" height="308" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<rect x="40" y="324" width="1200" height="44" rx="6" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="349" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">Job title</text>
+<text x="546" y="349" font-size="12" fill="#6b7280" font-weight="600" text-anchor="end">Headcount ↕</text>
+<text x="716" y="349" font-size="12" fill="#6b7280" font-weight="600" text-anchor="end">Minimum</text>
+<text x="886" y="349" font-size="12" fill="#6b7280" font-weight="600" text-anchor="end">Median ↓</text>
+<text x="1056" y="349" font-size="12" fill="#6b7280" font-weight="600" text-anchor="end">Average</text>
+<text x="1226" y="349" font-size="12" fill="#6b7280" font-weight="600" text-anchor="end">Maximum</text>
+<line x1="40" y1="368" x2="1240" y2="368" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="393" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">Engineering Manager</text>
+<text x="546" y="393" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">92</text>
+<text x="716" y="393" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹32,00,000</text>
+<text x="886" y="393" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹41,50,000</text>
+<text x="1056" y="393" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹43,20,000</text>
+<text x="1226" y="393" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹78,00,000</text>
+<line x1="40" y1="412" x2="1240" y2="412" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="437" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">Senior Software Engineer</text>
+<text x="546" y="437" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">418</text>
+<text x="716" y="437" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹19,00,000</text>
+<text x="886" y="437" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹26,40,000</text>
+<text x="1056" y="437" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹27,10,000</text>
+<text x="1226" y="437" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹44,00,000</text>
+<line x1="40" y1="456" x2="1240" y2="456" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="481" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">Product Manager</text>
+<text x="546" y="481" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">126</text>
+<text x="716" y="481" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹18,50,000</text>
+<text x="886" y="481" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹24,80,000</text>
+<text x="1056" y="481" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹25,60,000</text>
+<text x="1226" y="481" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹39,00,000</text>
+<line x1="40" y1="500" x2="1240" y2="500" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="525" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">Software Engineer</text>
+<text x="546" y="525" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">1,024</text>
+<text x="716" y="525" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹8,00,000</text>
+<text x="886" y="525" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹14,90,000</text>
+<text x="1056" y="525" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹15,30,000</text>
+<text x="1226" y="525" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹26,00,000</text>
+<line x1="40" y1="544" x2="1240" y2="544" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="569" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">Data Analyst</text>
+<text x="546" y="569" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">211</text>
+<text x="716" y="569" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹6,50,000</text>
+<text x="886" y="569" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹10,20,000</text>
+<text x="1056" y="569" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹10,90,000</text>
+<text x="1226" y="569" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹19,50,000</text>
+<line x1="40" y1="588" x2="1240" y2="588" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="613" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">…</text>
+<text x="546" y="613" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end"></text>
+<text x="716" y="613" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end"></text>
+<text x="886" y="613" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end"></text>
+<text x="1056" y="613" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end"></text>
+<text x="1226" y="613" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end"></text>
+<rect x="40" y="660" width="470" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="50" y="677" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">All figures in the country's own currency — no conversion needed</text>
+<rect x="40" y="696" width="440" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="50" y="713" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">Toggle switches the table between job title and department</text>
+<rect x="40" y="732" width="490" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="50" y="749" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">Groups with fewer than 3 people are shown but flagged “small sample”</text>
+<rect x="560" y="660" width="400" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="570" y="677" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">Columns sortable; default sort: median, highest first</text>
+<rect x="560" y="696" width="430" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="570" y="713" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">Country switch updates the URL: /insights/IN → /insights/DE</text>
+<rect x="560" y="732" width="360" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="570" y="749" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">Insights tab opens India (/insights/IN) by default</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiYTAzNDIyNS03MjQ3LTQ0Y2UtYTMwYS1iZmJkNmI4MzVkMGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKNMzBUQwO6Kwms38CzkPW8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1NmFlZGI1NS0yNzIyLTRmZTItYTQxNC1mYWZlMmVlMDgwYTFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNopdDz454HTXp3T7vTOuUwjwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggdCOVWFeQy5V6UZ2GjEVVlMXPIUN4o3v1J1HhnX+9KAOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEnUOXsJNixa5h1sMgP8HxUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPE7OzKLhckwhUdN/v/8FCRhqvKnemNlOTbOQbLODxMwZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSkjZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJhMDM0MjI1LTcyNDctNDRjZS1hMzBhLWJmYmQ2YjgzNWQwYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjBlMWQ1NGJiLWZiMWQtNGY2My1hMWM5LWUzN2QyYmYwYTM0MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB0I5VYV5DLlXpRnYaMRVWUxc8hQ3ije/UnUeGdf70oA6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggdHnuufAgnP+ObuOkB3ayMorvkaLPSdn/bJcsXaMZ4KqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggUKXG76+Hl6257HQ4v/KQ9+hqH8zXeqp3qmLzmEw4WZl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQF/a8Q2rifasqieZnZLVMum9IcJ5KASZFeuwDURIdjTsIY1Wo26VBkXYQqxUagCm8Sepp8rX6kLMu2U99IQfN6c=</c2pa:manifest></metadata></svg>

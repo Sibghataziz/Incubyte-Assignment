@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" font-family="Inter, 'Segoe UI', Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Wireframe: Dashboard</title>
+<rect width="1280" height="860" fill="#ffffff"/>
+<rect x="0" y="0" width="1280" height="56" rx="0" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text x="28" y="35" font-size="18" fill="#ffffff" font-weight="700" text-anchor="start">ACME Salary</text>
+<text x="200" y="35" font-size="14" fill="#ffffff" font-weight="600" text-anchor="start">Dashboard</text>
+<line x1="200" y1="52" x2="273.8" y2="52" stroke="#ffffff" stroke-width="3"/>
+<text x="330" y="35" font-size="14" fill="#9ca3af" font-weight="400" text-anchor="start">Employees</text>
+<text x="460" y="35" font-size="14" fill="#9ca3af" font-weight="400" text-anchor="start">Insights</text>
+<text x="1252" y="35" font-size="13" fill="#9ca3af" font-weight="400" text-anchor="end">HR Manager</text>
+<text x="40" y="100" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">Dashboard</text>
+<text x="40" y="124" font-size="13" fill="#6b7280" font-weight="400" text-anchor="start">Active employees only</text>
+<rect x="40.0" y="148" width="285.0" height="92" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="58.0" y="178" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">ACTIVE EMPLOYEES</text>
+<text x="58.0" y="210" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">9,812</text>
+<rect x="345.0" y="148" width="285.0" height="92" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="363.0" y="178" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">COUNTRIES</text>
+<text x="363.0" y="210" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">8</text>
+<rect x="650.0" y="148" width="285.0" height="92" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="668.0" y="178" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">DEPARTMENTS</text>
+<text x="668.0" y="210" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">7</text>
+<rect x="955.0" y="148" width="285.0" height="92" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="973.0" y="178" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">TOTAL PAY (USD)</text>
+<text x="973.0" y="210" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">$612.4M</text>
+<text x="973.0" y="230" font-size="11" fill="#6b7280" font-weight="400" text-anchor="start">Indicative · rates as of 01 Nov 2026</text>
+<text x="40" y="284" font-size="16" fill="#1f2937" font-weight="700" text-anchor="start">Pay by country</text>
+<text x="40" y="304" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">Local currency · click a row for the breakdown</text>
+<rect x="40" y="316" width="680" height="240" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<rect x="40" y="316" width="680" height="40" rx="6" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="341" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">Country</text>
+<text x="204" y="341" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">Currency</text>
+<text x="366" y="341" font-size="12" fill="#6b7280" font-weight="600" text-anchor="end">Headcount</text>
+<text x="506" y="341" font-size="12" fill="#6b7280" font-weight="600" text-anchor="end">Median</text>
+<text x="646" y="341" font-size="12" fill="#6b7280" font-weight="600" text-anchor="end">Average</text>
+<text x="674" y="341" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start"></text>
+<line x1="40" y1="356" x2="720" y2="356" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="381" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">India</text>
+<text x="204" y="381" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">INR</text>
+<text x="366" y="381" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">3,104</text>
+<text x="506" y="381" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹14,20,000</text>
+<text x="646" y="381" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">₹16,85,000</text>
+<text x="674" y="381" font-size="13" fill="#2563eb" font-weight="600" text-anchor="start">View ›</text>
+<line x1="40" y1="396" x2="720" y2="396" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="421" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">United States</text>
+<text x="204" y="421" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">USD</text>
+<text x="366" y="421" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">2,215</text>
+<text x="506" y="421" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">$118,000</text>
+<text x="646" y="421" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">$124,500</text>
+<text x="674" y="421" font-size="13" fill="#2563eb" font-weight="600" text-anchor="start">View ›</text>
+<line x1="40" y1="436" x2="720" y2="436" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="461" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">United Kingdom</text>
+<text x="204" y="461" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">GBP</text>
+<text x="366" y="461" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">1,402</text>
+<text x="506" y="461" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">£64,000</text>
+<text x="646" y="461" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">£68,900</text>
+<text x="674" y="461" font-size="13" fill="#2563eb" font-weight="600" text-anchor="start">View ›</text>
+<line x1="40" y1="476" x2="720" y2="476" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="501" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">Germany</text>
+<text x="204" y="501" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">EUR</text>
+<text x="366" y="501" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">1,118</text>
+<text x="506" y="501" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">€71,500</text>
+<text x="646" y="501" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">€74,200</text>
+<text x="674" y="501" font-size="13" fill="#2563eb" font-weight="600" text-anchor="start">View ›</text>
+<line x1="40" y1="516" x2="720" y2="516" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="541" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">…</text>
+<text x="204" y="541" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start"></text>
+<text x="366" y="541" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end"></text>
+<text x="506" y="541" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end"></text>
+<text x="646" y="541" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end"></text>
+<text x="674" y="541" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start"></text>
+<text x="740" y="284" font-size="16" fill="#1f2937" font-weight="700" text-anchor="start">Org overview in USD</text>
+<text x="740" y="304" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">Median salary per country, converted to USD</text>
+<rect x="740" y="316" width="500" height="258" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<rect x="770" y="339.0" width="40" height="177.0" rx="3" fill="#bfdbfe" stroke="#93c5fd" stroke-width="1"/>
+<text x="790.0" y="534" font-size="12" fill="#6b7280" font-weight="400" text-anchor="middle">US</text>
+<text x="790.0" y="333.0" font-size="11" fill="#1f2937" font-weight="400" text-anchor="middle">$118k</text>
+<rect x="828" y="400.5" width="40" height="115.5" rx="3" fill="#bfdbfe" stroke="#93c5fd" stroke-width="1"/>
+<text x="848.0" y="534" font-size="12" fill="#6b7280" font-weight="400" text-anchor="middle">DE</text>
+<text x="848.0" y="394.5" font-size="11" fill="#1f2937" font-weight="400" text-anchor="middle">$77k</text>
+<rect x="886" y="394.5" width="40" height="121.5" rx="3" fill="#bfdbfe" stroke="#93c5fd" stroke-width="1"/>
+<text x="906.0" y="534" font-size="12" fill="#6b7280" font-weight="400" text-anchor="middle">GB</text>
+<text x="906.0" y="388.5" font-size="11" fill="#1f2937" font-weight="400" text-anchor="middle">$81k</text>
+<rect x="944" y="411.0" width="40" height="105.0" rx="3" fill="#bfdbfe" stroke="#93c5fd" stroke-width="1"/>
+<text x="964.0" y="534" font-size="12" fill="#6b7280" font-weight="400" text-anchor="middle">AE</text>
+<text x="964.0" y="405.0" font-size="11" fill="#1f2937" font-weight="400" text-anchor="middle">$70k</text>
+<rect x="1002" y="408.0" width="40" height="108.0" rx="3" fill="#bfdbfe" stroke="#93c5fd" stroke-width="1"/>
+<text x="1022.0" y="534" font-size="12" fill="#6b7280" font-weight="400" text-anchor="middle">SG</text>
+<text x="1022.0" y="402.0" font-size="11" fill="#1f2937" font-weight="400" text-anchor="middle">$72k</text>
+<rect x="1060" y="405.0" width="40" height="111.0" rx="3" fill="#bfdbfe" stroke="#93c5fd" stroke-width="1"/>
+<text x="1080.0" y="534" font-size="12" fill="#6b7280" font-weight="400" text-anchor="middle">CA</text>
+<text x="1080.0" y="399.0" font-size="11" fill="#1f2937" font-weight="400" text-anchor="middle">$74k</text>
+<rect x="1118" y="412.5" width="40" height="103.5" rx="3" fill="#bfdbfe" stroke="#93c5fd" stroke-width="1"/>
+<text x="1138.0" y="534" font-size="12" fill="#6b7280" font-weight="400" text-anchor="middle">AU</text>
+<text x="1138.0" y="406.5" font-size="11" fill="#1f2937" font-weight="400" text-anchor="middle">$69k</text>
+<rect x="1176" y="490.5" width="40" height="25.5" rx="3" fill="#bfdbfe" stroke="#93c5fd" stroke-width="1"/>
+<text x="1196.0" y="534" font-size="12" fill="#6b7280" font-weight="400" text-anchor="middle">IN</text>
+<text x="1196.0" y="484.5" font-size="11" fill="#1f2937" font-weight="400" text-anchor="middle">$17k</text>
+<line x1="760" y1="516" x2="1220" y2="516" stroke="#6b7280" stroke-width="1"/>
+<text x="756" y="564" font-size="11" fill="#b45309" font-weight="600" text-anchor="start">Indicative · rates as of 01 Nov 2026</text>
+<text x="40" y="602" font-size="16" fill="#1f2937" font-weight="700" text-anchor="start">Pay by department</text>
+<text x="40" y="622" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">Converted to USD · indicative</text>
+<rect x="40" y="634" width="680" height="200" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<rect x="40" y="634" width="680" height="40" rx="6" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="659" font-size="12" fill="#6b7280" font-weight="600" text-anchor="start">Department</text>
+<text x="366" y="659" font-size="12" fill="#6b7280" font-weight="600" text-anchor="end">Headcount</text>
+<text x="526" y="659" font-size="12" fill="#6b7280" font-weight="600" text-anchor="end">Median (USD)</text>
+<text x="706" y="659" font-size="12" fill="#6b7280" font-weight="600" text-anchor="end">Total pay (USD)</text>
+<line x1="40" y1="674" x2="720" y2="674" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="699" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">Engineering</text>
+<text x="366" y="699" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">3,410</text>
+<text x="526" y="699" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">$71,000</text>
+<text x="706" y="699" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">$262.1M</text>
+<line x1="40" y1="714" x2="720" y2="714" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="739" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">Sales</text>
+<text x="366" y="739" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">1,980</text>
+<text x="526" y="739" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">$58,500</text>
+<text x="706" y="739" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">$118.4M</text>
+<line x1="40" y1="754" x2="720" y2="754" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="779" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">Operations</text>
+<text x="366" y="779" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">1,512</text>
+<text x="526" y="779" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">$41,200</text>
+<text x="706" y="779" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end">$64.0M</text>
+<line x1="40" y1="794" x2="720" y2="794" stroke="#d1d5db" stroke-width="1"/>
+<text x="54" y="819" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start">…</text>
+<text x="366" y="819" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end"></text>
+<text x="526" y="819" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end"></text>
+<text x="706" y="819" font-size="13" fill="#1f2937" font-weight="400" text-anchor="end"></text>
+<rect x="740" y="600" width="468.79999999999995" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="750" y="617" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">Different currencies are never added without converting to USD first</text>
+<rect x="740" y="636" width="363.2" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="750" y="653" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">Country rows link to /insights/:countryCode (Flow 5)</text>
+<rect x="740" y="672" width="409.4" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="750" y="689" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">Loading: skeleton cards &amp; rows · Error: inline retry banner</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5ZjU2YjBjMS01NDA0LTRhNTEtYjJlMy04ZTYyODE5NDQzNzAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBIzsL+VRE0s05VSaJhyujIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1ZTAxZWRhYi1iNTI2LTRlMTQtODhlMy0yODUwNTEyOWM4OGJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoeHfo9euNFCeomo8xn9qbLAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg3xjMeCxCHyJyL0VZV9tg8zLmJ4DdI4WKeNZtfzP9b/2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHIq1jxpuUEq8nFrIkiJ+L4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHYs+UVoiJtkI6ls2koljK7MguPezqlPU7l9lmQJa+leZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTaFZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjlmNTZiMGMxLTU0MDQtNGE1MS1iMmUzLThlNjI4MTk0NDM3MC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk4MTk3NDJmLWQ1NmMtNDdlMy04NTY5LTQ2NWEwZTMzZjdmNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDfGMx4LEIfInIvRVlX22DzMuYngN0jhYp41m1/M/1v/aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggL72w4tlSsSKOoNuM+ciZTzDodjHbI3JQOJ/NlFqzB0qiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg3P+Ut4Xk/jzIfIVSbioOX+4I4BNI5oPJguWzGVXlv5x0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGZZ1RWY0Chrid5707I2vmKKuDfAgBIK7l7u1vD+fv5yJNSQTXO1KQNQtbyMbIRS92UAjD4loIdaIrLr6V6CRvo=</c2pa:manifest></metadata></svg>

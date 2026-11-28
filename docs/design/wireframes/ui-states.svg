@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1510" viewBox="0 0 1280 1510" font-family="Inter, 'Segoe UI', Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Wireframe: UI states</title>
+<rect width="1280" height="1510" fill="#ffffff"/>
+<text x="40" y="40" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">UI states</text>
+<text x="170" y="40" font-size="14" fill="#6b7280" font-weight="400" text-anchor="start">Shared patterns used on every screen</text>
+<text x="40" y="88" font-size="15" fill="#1f2937" font-weight="700" text-anchor="start">1. Loading (skeleton)</text>
+<rect x="40" y="100" width="590" height="300" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<rect x="60" y="120" width="170" height="60" rx="6" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1"/>
+<rect x="250" y="120" width="170" height="60" rx="6" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1"/>
+<rect x="440" y="120" width="170" height="60" rx="6" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1"/>
+<rect x="60" y="200" width="550" height="30" rx="4" fill="#e5e7eb" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="60" y="240" width="550" height="24" rx="4" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1"/>
+<rect x="60" y="276" width="550" height="24" rx="4" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1"/>
+<rect x="60" y="312" width="550" height="24" rx="4" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1"/>
+<rect x="60" y="368" width="380" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="70" y="385" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">Same layout as the real page; no full-page spinner</text>
+<text x="650" y="88" font-size="15" fill="#1f2937" font-weight="700" text-anchor="start">2. Empty: no results</text>
+<rect x="650" y="100" width="590" height="300" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="945.0" y="210" font-size="17" fill="#1f2937" font-weight="700" text-anchor="middle">No employees match these filters</text>
+<text x="945.0" y="238" font-size="13" fill="#6b7280" font-weight="400" text-anchor="middle">Try a different search, or clear the filters.</text>
+<rect x="885.0" y="260" width="120" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="945.0" y="282" font-size="13" fill="#1f2937" font-weight="600" text-anchor="middle">Clear filters</text>
+<rect x="670" y="368" width="550" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="680" y="385" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">Insights for a country with no active employees: 'No active employees in &lt;country&gt;'</text>
+<text x="40" y="438" font-size="15" fill="#1f2937" font-weight="700" text-anchor="start">3. Error: request failed</text>
+<rect x="40" y="450" width="590" height="300" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<rect x="60" y="474" width="550" height="56" rx="6" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+<text x="80" y="500" font-size="14" fill="#dc2626" font-weight="700" text-anchor="start">Couldn't load employees.</text>
+<text x="80" y="520" font-size="13" fill="#dc2626" font-weight="400" text-anchor="start">Check your connection and try again.</text>
+<rect x="500" y="485" width="80" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="540.0" y="507" font-size="13" fill="#1f2937" font-weight="600" text-anchor="middle">Retry</text>
+<rect x="60" y="550" width="550" height="24" rx="4" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1"/>
+<rect x="60" y="586" width="550" height="24" rx="4" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1"/>
+<rect x="60" y="622" width="550" height="24" rx="4" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1"/>
+<rect x="60" y="718" width="520" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="70" y="735" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">Banner replaces only the failed section; the rest of the page stays usable</text>
+<text x="650" y="438" font-size="15" fill="#1f2937" font-weight="700" text-anchor="start">4. Not found: unknown employee or country</text>
+<rect x="650" y="450" width="590" height="300" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="945.0" y="550" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Employee not found</text>
+<text x="945.0" y="578" font-size="13" fill="#6b7280" font-weight="400" text-anchor="middle">The link may be wrong or out of date.</text>
+<rect x="855.0" y="602" width="180" height="34" rx="6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="945.0" y="624" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle">Back to Employees</text>
+<rect x="670" y="718" width="470" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="680" y="735" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">/insights/XX → 'Country not found' + Back to Insights (opens India)</text>
+<text x="40" y="788" font-size="15" fill="#1f2937" font-weight="700" text-anchor="start">5. Confirm deactivate</text>
+<rect x="40" y="800" width="590" height="300" rx="8" fill="#e5e7eb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="125" y="860" width="420" height="180" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="149" y="900" font-size="17" fill="#1f2937" font-weight="700" text-anchor="start">Deactivate Aarav Sharma?</text>
+<text x="149" y="932" font-size="13" fill="#6b7280" font-weight="400" text-anchor="start">They will be hidden from the default list and</text>
+<text x="149" y="952" font-size="13" fill="#6b7280" font-weight="400" text-anchor="start">excluded from all insights. You can reactivate</text>
+<text x="149" y="972" font-size="13" fill="#6b7280" font-weight="400" text-anchor="start">them later.</text>
+<rect x="391" y="986" width="130" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="456.0" y="1008" font-size="13" fill="#1f2937" font-weight="600" text-anchor="middle">Deactivate</text>
+<rect x="391" y="986" width="130" height="34" rx="6" fill="#dc2626" stroke="#dc2626" stroke-width="1"/>
+<text x="456" y="1008" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle">Deactivate</text>
+<rect x="289" y="986" width="90" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="334.0" y="1008" font-size="13" fill="#1f2937" font-weight="600" text-anchor="middle">Cancel</text>
+<text x="650" y="788" font-size="15" fill="#1f2937" font-weight="700" text-anchor="start">6. Confirm reactivate</text>
+<rect x="650" y="800" width="590" height="300" rx="8" fill="#e5e7eb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="735" y="860" width="420" height="180" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="759" y="900" font-size="17" fill="#1f2937" font-weight="700" text-anchor="start">Reactivate Priya Nair?</text>
+<text x="759" y="932" font-size="13" fill="#6b7280" font-weight="400" text-anchor="start">They will appear in the default list again and</text>
+<text x="759" y="952" font-size="13" fill="#6b7280" font-weight="400" text-anchor="start">be counted in insights.</text>
+<rect x="1001" y="986" width="130" height="34" rx="6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="1066.0" y="1008" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle">Reactivate</text>
+<rect x="899" y="986" width="90" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="944.0" y="1008" font-size="13" fill="#1f2937" font-weight="600" text-anchor="middle">Cancel</text>
+<text x="40" y="1138" font-size="15" fill="#1f2937" font-weight="700" text-anchor="start">7. Unsaved changes</text>
+<rect x="40" y="1150" width="590" height="300" rx="8" fill="#e5e7eb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="125" y="1210" width="420" height="180" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="149" y="1250" font-size="17" fill="#1f2937" font-weight="700" text-anchor="start">Discard changes?</text>
+<text x="149" y="1282" font-size="13" fill="#6b7280" font-weight="400" text-anchor="start">You have unsaved changes to this employee.</text>
+<text x="149" y="1302" font-size="13" fill="#6b7280" font-weight="400" text-anchor="start">If you leave now, they will be lost.</text>
+<rect x="391" y="1336" width="130" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="456.0" y="1358" font-size="13" fill="#1f2937" font-weight="600" text-anchor="middle">Discard</text>
+<rect x="391" y="1336" width="130" height="34" rx="6" fill="#dc2626" stroke="#dc2626" stroke-width="1"/>
+<text x="456" y="1358" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle">Discard</text>
+<rect x="255" y="1336" width="124" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="317.0" y="1358" font-size="13" fill="#1f2937" font-weight="600" text-anchor="middle">Keep editing</text>
+<text x="650" y="1138" font-size="15" fill="#1f2937" font-weight="700" text-anchor="start">8. Toasts (top-right, auto-hide after 4 s)</text>
+<rect x="650" y="1150" width="590" height="300" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<rect x="770" y="1180" width="350" height="48" rx="6" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1"/>
+<text x="790" y="1210" font-size="14" fill="#15803d" font-weight="600" text-anchor="start">✓  Employee saved</text>
+<rect x="770" y="1244" width="350" height="48" rx="6" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1"/>
+<text x="790" y="1274" font-size="14" fill="#15803d" font-weight="600" text-anchor="start">✓  Aarav Sharma deactivated</text>
+<rect x="770" y="1308" width="350" height="48" rx="6" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+<text x="790" y="1338" font-size="14" fill="#dc2626" font-weight="600" text-anchor="start">✕  Couldn't save. Please try again.</text>
+<rect x="670" y="1418" width="420" height="26" rx="4" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>
+<text x="680" y="1435" font-size="12" fill="#713f12" font-weight="400" text-anchor="start">Field errors stay on the form; toasts are for outcomes only</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplOTMxZDBlZi05ZWQyLTRkNDAtYWVlYi04YTQyYmM1YjUxNGEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJfSfYci3ntlugVEluC9Ll4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4NjBmNDc3Yi1kZjE4LTQ5M2EtYWI5Yy04ZWI3NDBlZDdmNDhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoalwchcaqMHXq4VUXbPRIrwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggL1zL5dnoYWE5G+1xWmqRq7mSzAWzEHSW0d7MvVofrCikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLeOjKgXsMKJFUWBW+M50M8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPQwOQFWAnqpy9bq5y77JCQ7i3YY6d6xRKMBKpu+12WLZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GShEZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmU5MzFkMGVmLTllZDItNGQ0MC1hZWViLThhNDJiYzViNTE0YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjkyOGFlYzVkLWJhOWMtNDMyYi1iMDMwLTQxMWM0ZWM0YWQ3ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAvXMvl2ehhYTkb7XFaapGruZLMBbMQdJbR3sy9Wh+sKKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggpj3OZHqPBxP0KBDn/fWFni8Cal7X63QJ3iqyARn2h6iiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggEMQ8a/1c2qWtY+BwZXrmrwT+LvYbFR4AKRMH1sQIRmh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCqQ08bpVgPUixRUJ15uR4BqREjDvXDSTc1GsQxgHBlrpgsQHmMxJNxOOV6nosamN/TblB8unkhCxyBz4NTmJm8=</c2pa:manifest></metadata></svg>

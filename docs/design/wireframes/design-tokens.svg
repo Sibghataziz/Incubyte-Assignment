@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" font-family="Inter, 'Segoe UI', Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Design tokens</title>
+<rect width="1280" height="760" fill="#ffffff"/>
+<text x="40" y="48" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">Design tokens</text>
+<text x="40" y="90" font-size="14" fill="#6b7280" font-weight="700" text-anchor="start">Neutral</text>
+<rect x="40" y="102" width="180" height="56" rx="6" fill="#1f2937" stroke="#d1d5db" stroke-width="1"/>
+<text x="40" y="178" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">text</text>
+<text x="40" y="196" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#1f2937</text>
+<rect x="240" y="102" width="180" height="56" rx="6" fill="#6b7280" stroke="#d1d5db" stroke-width="1"/>
+<text x="240" y="178" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">text-muted</text>
+<text x="240" y="196" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#6b7280</text>
+<rect x="440" y="102" width="180" height="56" rx="6" fill="#d1d5db" stroke="#d1d5db" stroke-width="1"/>
+<text x="440" y="178" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">border</text>
+<text x="440" y="196" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#d1d5db</text>
+<rect x="640" y="102" width="180" height="56" rx="6" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
+<text x="640" y="178" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">surface-muted</text>
+<text x="640" y="196" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#f3f4f6</text>
+<rect x="840" y="102" width="180" height="56" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="840" y="178" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">surface</text>
+<text x="840" y="196" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#ffffff</text>
+<text x="40" y="230" font-size="14" fill="#6b7280" font-weight="700" text-anchor="start">Brand</text>
+<rect x="40" y="242" width="180" height="56" rx="6" fill="#2563eb" stroke="#d1d5db" stroke-width="1"/>
+<text x="40" y="318" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">primary</text>
+<text x="40" y="336" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#2563eb</text>
+<rect x="240" y="242" width="180" height="56" rx="6" fill="#1d4ed8" stroke="#d1d5db" stroke-width="1"/>
+<text x="240" y="318" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">primary-hover</text>
+<text x="240" y="336" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#1d4ed8</text>
+<rect x="440" y="242" width="180" height="56" rx="6" fill="#dbeafe" stroke="#d1d5db" stroke-width="1"/>
+<text x="440" y="318" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">primary-subtle</text>
+<text x="440" y="336" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#dbeafe</text>
+<text x="40" y="370" font-size="14" fill="#6b7280" font-weight="700" text-anchor="start">Status</text>
+<rect x="40" y="382" width="180" height="56" rx="6" fill="#15803d" stroke="#d1d5db" stroke-width="1"/>
+<text x="40" y="458" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">success</text>
+<text x="40" y="476" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#15803d</text>
+<rect x="240" y="382" width="180" height="56" rx="6" fill="#f0fdf4" stroke="#d1d5db" stroke-width="1"/>
+<text x="240" y="458" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">success-bg</text>
+<text x="240" y="476" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#f0fdf4</text>
+<rect x="440" y="382" width="180" height="56" rx="6" fill="#dc2626" stroke="#d1d5db" stroke-width="1"/>
+<text x="440" y="458" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">danger</text>
+<text x="440" y="476" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#dc2626</text>
+<rect x="640" y="382" width="180" height="56" rx="6" fill="#fef2f2" stroke="#d1d5db" stroke-width="1"/>
+<text x="640" y="458" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">danger-bg</text>
+<text x="640" y="476" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#fef2f2</text>
+<rect x="840" y="382" width="180" height="56" rx="6" fill="#b45309" stroke="#d1d5db" stroke-width="1"/>
+<text x="840" y="458" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">warning</text>
+<text x="840" y="476" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#b45309</text>
+<rect x="1040" y="382" width="180" height="56" rx="6" fill="#fffbeb" stroke="#d1d5db" stroke-width="1"/>
+<text x="1040" y="458" font-size="13" fill="#1f2937" font-weight="600" text-anchor="start">warning-bg</text>
+<text x="1040" y="476" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">#fffbeb</text>
+<text x="40" y="510" font-size="14" fill="#6b7280" font-weight="700" text-anchor="start">Type scale (Inter, tabular numbers for money)</text>
+<text x="40" y="546" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">display · 24px</text>
+<text x="220" y="546" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">Dashboard</text>
+<text x="40" y="586" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">title · 18px</text>
+<text x="220" y="586" font-size="18" fill="#1f2937" font-weight="700" text-anchor="start">Pay by country</text>
+<text x="40" y="620" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">body · 14px</text>
+<text x="220" y="620" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">Aarav Sharma · Software Engineer</text>
+<text x="40" y="654" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">small · 12px</text>
+<text x="220" y="654" font-size="12" fill="#1f2937" font-weight="400" text-anchor="start">Indicative · rates as of 01 Nov 2026</text>
+<text x="40" y="688" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">number · 24px</text>
+<text x="220" y="688" font-size="24" fill="#1f2937" font-weight="700" text-anchor="start">₹14,20,000</text>
+<text x="760" y="510" font-size="14" fill="#6b7280" font-weight="700" text-anchor="start">Spacing (4px base)</text>
+<text x="760" y="552" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">space-1</text>
+<rect x="850" y="540" width="16" height="16" rx="2" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+<text x="876" y="553" font-size="12" fill="#1f2937" font-weight="400" text-anchor="start">4px</text>
+<text x="760" y="582" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">space-2</text>
+<rect x="850" y="570" width="32" height="16" rx="2" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+<text x="892" y="583" font-size="12" fill="#1f2937" font-weight="400" text-anchor="start">8px</text>
+<text x="760" y="612" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">space-3</text>
+<rect x="850" y="600" width="48" height="16" rx="2" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+<text x="908" y="613" font-size="12" fill="#1f2937" font-weight="400" text-anchor="start">12px</text>
+<text x="760" y="642" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">space-4</text>
+<rect x="850" y="630" width="64" height="16" rx="2" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+<text x="924" y="643" font-size="12" fill="#1f2937" font-weight="400" text-anchor="start">16px</text>
+<text x="760" y="672" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">space-5</text>
+<rect x="850" y="660" width="96" height="16" rx="2" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+<text x="956" y="673" font-size="12" fill="#1f2937" font-weight="400" text-anchor="start">24px</text>
+<text x="760" y="702" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">space-6</text>
+<rect x="850" y="690" width="128" height="16" rx="2" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+<text x="988" y="703" font-size="12" fill="#1f2937" font-weight="400" text-anchor="start">32px</text>
+<text x="760" y="732" font-size="12" fill="#6b7280" font-weight="400" text-anchor="start">space-7</text>
+<rect x="850" y="720" width="192" height="16" rx="2" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+<text x="1052" y="733" font-size="12" fill="#1f2937" font-weight="400" text-anchor="start">48px</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowZmI1MjM5OC0yN2Q3LTRhZTQtYmJiMy1jZTBhNzgxNjdkMGIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLvEObZ1fe9nN+ENcDQZzjsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozYWQ3MmU4Ny0zMmJiLTRhMTUtYTI5MS1jOTVjMzkyZTE3OGJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo/KeGR5XzgXcglPCAtg1WJAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggMufiSE9XVbZxZ25Wq5653tAoVyIWZwKbBQsDDHK4pJWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFCyGdNX0rAc7V7KtteCljYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIA6/7TymBY4X3Qh7ri+UoaC0NpCYGKLUAflu2TPKSjomZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSHyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjBmYjUyMzk4LTI3ZDctNGFlNC1iYmIzLWNlMGE3ODE2N2QwYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjM5OTUwM2M4LTFlMjMtNDBmMS1hNDFlLTRiYzg1ZTQzNjA5OXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAy5+JIT1dVtnFnblarnrne0ChXIhZnApsFCwMMcriklaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggWSXsYhsskRKLGbBlPqE8aD0V6UL6zpQQPt5fBBPiziKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggNdea8aWEWsnaXmgHZhoZWhbDQLGP3k6+55xs+Hj4aYh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPsT6MIili3mYGHOMs3ztGDmgmq8kDmtbyoSpWtHQBkH4b8bdiZcROUp2jmE4QG6F2PQnwRZG/Eb4xvbgCggkgU=</c2pa:manifest></metadata></svg>
