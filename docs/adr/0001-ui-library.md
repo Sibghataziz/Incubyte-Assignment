@@ -41,4 +41,4 @@ Packages: `@mantine/core`, `@mantine/hooks`, `@mantine/form`, `@mantine/notifica
 - The table needs a small wrapper (`DataTable`) that connects TanStack Table to Mantine's markup, sort headers and pagination. It's written once and reused.
 - `@mantine/charts` is built on Recharts, which is enough for one bar chart. A richer chart library would be a later decision.
 - We follow Mantine's styling approach (CSS modules and theme props), not Tailwind.
-- If the UI ever needed a very different look, swapping the library would mostly touch our wrapper components, because pages only use our own component layer (see the component inventory).
+- If the UI ever needed a very different look, swapping the library would mostly touch our wrapper components, because pages use our own component layer for anything beyond plain layout primitives (see the [component inventory](../design/components.md)).
