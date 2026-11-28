@@ -36,3 +36,12 @@ ACME's HR team manages salaries for **10,000 employees across multiple countries
 | **Company-wide audit log of who changed what** | Without logins there is no "who" to record. |
 | **Live exchange rates** | Reports would change every day and depend on an external service. Fixed, dated rates keep results reproducible and tests deterministic. |
 | **Approval workflows, notifications** | Both need several users; there is only one persona. |
+
+## 5. Non-functional requirements
+- **Performance:** APIs respond at p95 < 300 ms on 10,000 rows. Aggregation runs in SQL with indexes, and the browser never loads the full table.
+- **Money:** stored as integers in the smallest currency unit with an ISO-4217 code. No floating-point money, and no summing across currencies without conversion.
+- **Integrity:** inactive employees are excluded from insights by default.
+- **Quality:** business rules (validation, statistics, currency) are built test-first. Tests are fast and deterministic, and commits are small and incremental.
+
+## 6. Assumptions (to be confirmed with Incubyte)
+Every employee has one fixed annual base salary. Each country has a single currency. One HR Manager uses the app at a time. No hard deadline has been given, so the aim is to submit as soon as possible.
