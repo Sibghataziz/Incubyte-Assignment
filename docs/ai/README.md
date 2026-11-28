@@ -26,3 +26,4 @@ Selected prompts per step, in the same order as the Git history. Each entry reco
 - [01 – Requirements](prompts/01-requirements.md)
 - [02 – UI design](prompts/02-ui-design.md)
 - [03 – UI library](prompts/03-ui-library.md)
+- [04 – Data model](prompts/04-data-model.md)
