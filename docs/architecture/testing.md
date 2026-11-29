@@ -3,8 +3,8 @@
 Test-first, fast and deterministic. Business rules are written test-first (red → green → refactor), and each layer is tested at the cheapest level that proves it works.
 
 **Runner:** Vitest, with two projects: `unit` (no I/O, runs in seconds) and `integration` (real PostgreSQL).
-**CI also runs:** dependency-cruiser (import rules) and the OpenAPI response validator in the contract tests.
-**Database for tests:** PostgreSQL in Docker locally and as a service container in CI. A separate test database is migrated once per run and reset between tests.
+**Also:** dependency-cruiser checks the import rules, and the contract tests use the OpenAPI response validator.
+**Database for tests:** a separate local PostgreSQL 16 database, `acme_test` (created by `scripts/create-databases.sql`), migrated once per run and reset between tests.
 
 ## By layer
 

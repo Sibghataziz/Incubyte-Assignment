@@ -39,7 +39,7 @@ apps/api/
 ├── .env.example                      Every environment variable, with safe example values
 ├── vitest.config.ts                  Vitest config (unit and integration projects)
 ├── drizzle.config.ts                 drizzle-kit config: schema location, migrations folder, database URL
-├── .dependency-cruiser.cjs           Import rules from §4, checked in CI
+├── .dependency-cruiser.cjs           Import rules from §4
 │
 ├── src/
 │   ├── server.ts                     Starts the HTTP server; graceful shutdown closes the DB pool
@@ -173,7 +173,7 @@ apps/api/
 | 10 | Joi is imported only in `controllers/vN/validators/`, `middleware/validate.ts` and `config/`. Zod is never imported by the API. |
 | 11 | Each controller function calls exactly one service method. |
 
-Rules 0–10 are enforced in CI by **dependency-cruiser** (`.dependency-cruiser.cjs`); rule 11 is checked in review. `GET /health` follows the same layers: route → `health.controller` → `health.service` → `health.repository`.
+Rules 0–10 are enforced by **dependency-cruiser** (`.dependency-cruiser.cjs`); rule 11 is checked in review. `GET /health` follows the same layers: route → `health.controller` → `health.service` → `health.repository`.
 
 ## 5. Cross-cutting
 
