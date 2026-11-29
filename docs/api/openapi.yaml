@@ -482,7 +482,7 @@ components:
         The department is not sent: it comes from the job title.
         Rules: fullName 1–100 chars after trimming; email unique (case-insensitive), max 254 chars;
         jobTitleId and countryCode must exist; salaryMinor is a positive integer no larger than
-        1,000,000,000 major units; hiredOn on or after 1970-01-01 and not in the future.
+        1,000,000,000 major units; hiredOn on or after 1970-01-01 and at most UTC today + 1 day.
       properties:
         fullName: { type: string, minLength: 1, maxLength: 100 }
         email: { type: string, format: email, maxLength: 254 }
