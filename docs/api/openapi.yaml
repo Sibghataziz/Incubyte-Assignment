@@ -1,0 +1,615 @@
+openapi: 3.1.0
+info:
+  title: ACME Salary Management API
+  version: 1.0.0
+  description: |
+    API for the HR Manager's salary management app.
+    Money is always an integer number of minor units plus an ISO-4217 currency code.
+    Converted USD figures are indicative and always come with `ratesAsOf`.
+servers:
+  - url: /api/v1
+
+tags:
+  - name: Reference
+    description: Fixed lists for filters and forms
+  - name: Employees
+  - name: Insights
+
+paths:
+  /countries:
+    get:
+      tags: [Reference]
+      summary: List countries with their currency
+      operationId: listCountries
+      responses:
+        '200':
+          description: All countries, ordered by name
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/Country' }
+
+  /departments:
+    get:
+      tags: [Reference]
+      summary: List departments with their job titles
+      operationId: listDepartments
+      responses:
+        '200':
+          description: All departments with job titles, ordered by name
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/DepartmentWithTitles' }
+
+  /employees:
+    get:
+      tags: [Employees]
+      summary: List employees (server-side paging, filtering and sorting)
+      operationId: listEmployees
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/PageSize'
+        - name: q
+          in: query
+          description: |
+            Case-insensitive "contains" match on full name or email. Trimmed; an empty value is ignored.
+            `%` and `_` are matched literally, not as wildcards.
+          schema: { type: string, maxLength: 100 }
+        - $ref: '#/components/parameters/CountryFilter'
+        - name: departmentId
+          in: query
+          schema: { type: integer, minimum: 1 }
+        - name: jobTitleId
+          in: query
+          schema: { type: integer, minimum: 1 }
+        - name: status
+          in: query
+          schema: { type: string, enum: [active, inactive, all], default: active }
+        - name: sort
+          in: query
+          description: |
+            `salary` is only allowed together with `country` (one currency).
+            Ties are broken by `id`, so paging never repeats or skips a row.
+          schema: { type: string, enum: [name, salary], default: name }
+        - $ref: '#/components/parameters/Order'
+      responses:
+        '200':
+          description: One page of employees
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data, meta]
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/EmployeeSummary' }
+                  meta: { $ref: '#/components/schemas/EmployeeListMeta' }
+              example:
+                data:
+                  - id: 3f1c2a9e-7b4d-4c1e-9a2f-5d6e7f8a9b0c
+                    fullName: Aarav Sharma
+                    email: aarav.sharma@acme.com
+                    jobTitle: { id: 1, name: Software Engineer }
+                    department: { id: 1, name: Engineering }
+                    country: { code: IN, name: India }
+                    salary: { amountMinor: 185000000, currency: INR }
+                    status: active
+                meta:
+                  page: 1
+                  pageSize: 20
+                  total: 9812
+                  totalPages: 491
+                  statusCounts: { active: 9812, inactive: 188 }
+        '400':
+          description: |
+            Invalid parameter (e.g. unknown country, department or job title, pageSize not 20/50/100),
+            or `sort=salary` without `country`. A department and job title that don't belong together
+            are valid but return no rows.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+    post:
+      tags: [Employees]
+      summary: Create an employee
+      operationId: createEmployee
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/EmployeeCreate' }
+            example:
+              fullName: Aarav Sharma
+              email: aarav.sharma@acme.com
+              jobTitleId: 1
+              countryCode: IN
+              salaryMinor: 185000000
+              hiredOn: '2024-03-15'
+      responses:
+        '201':
+          description: Created
+          headers:
+            Location:
+              description: URL of the new employee
+              schema: { type: string }
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/EmployeeResponse' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '409': { $ref: '#/components/responses/EmailTaken' }
+
+  /employees/{id}:
+    parameters:
+      - $ref: '#/components/parameters/EmployeeId'
+    get:
+      tags: [Employees]
+      summary: Get one employee (pre-fills the edit form)
+      operationId: getEmployee
+      responses:
+        '200':
+          description: The employee
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/EmployeeResponse' }
+        '404': { $ref: '#/components/responses/NotFound' }
+    patch:
+      tags: [Employees]
+      summary: Update an employee (partial)
+      description: |
+        Only the fields sent are validated and changed; the currency follows the country.
+        If `countryCode` changes to a country with a different currency, `salaryMinor` must be sent
+        in the same request, so an amount is never silently reinterpreted in another currency.
+        Single user, so the last write wins (no version check).
+      operationId: updateEmployee
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/EmployeeUpdate' }
+      responses:
+        '200':
+          description: Updated employee
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/EmployeeResponse' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '409': { $ref: '#/components/responses/EmailTaken' }
+
+  /employees/{id}/status:
+    parameters:
+      - $ref: '#/components/parameters/EmployeeId'
+    put:
+      tags: [Employees]
+      summary: Deactivate or reactivate an employee (idempotent)
+      description: |
+        Sets the employee's status. `inactive` deactivates (soft delete) and records `deactivatedAt`;
+        `active` reactivates and clears it. Setting the status the employee already has returns `200`
+        with no change. Kept separate from `PATCH /employees/{id}`, so saving the edit form can never
+        change an employee's status.
+      operationId: setEmployeeStatus
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/StatusUpdate' }
+            examples:
+              deactivate:
+                value: { status: inactive }
+              reactivate:
+                value: { status: active }
+      responses:
+        '200':
+          description: The employee with the requested status
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/EmployeeResponse' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+
+  /insights/summary:
+    get:
+      tags: [Insights]
+      summary: Dashboard stat cards (active employees only)
+      operationId: getSummary
+      responses:
+        '200':
+          description: Org-wide totals
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data: { $ref: '#/components/schemas/Summary' }
+              example:
+                data:
+                  activeEmployees: 9812
+                  countries: 5
+                  departments: 7
+                  totalPayUsd: { amountMinor: 61240000000, currency: USD }
+                  ratesAsOf: '2026-11-01'
+
+  /insights/countries:
+    get:
+      tags: [Insights]
+      summary: Pay per country (dashboard table and USD chart)
+      description: Stats are in each country's own currency; `medianUsd` is converted for the cross-country chart.
+      operationId: listCountryInsights
+      responses:
+        '200':
+          description: One row per country, ordered by name
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data, meta]
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/CountryPay' }
+                  meta: { $ref: '#/components/schemas/RatesMeta' }
+
+  /insights/departments:
+    get:
+      tags: [Insights]
+      summary: Pay per department across all countries, converted to USD
+      operationId: listDepartmentInsights
+      responses:
+        '200':
+          description: One row per department, ordered by name
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data, meta]
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/DepartmentPayUsd' }
+                  meta: { $ref: '#/components/schemas/RatesMeta' }
+
+  /insights/countries/{code}:
+    parameters:
+      - name: code
+        in: path
+        required: true
+        schema: { $ref: '#/components/schemas/CountryCode' }
+    get:
+      tags: [Insights]
+      summary: Pay in one country, broken down by job title or department
+      operationId: getCountryInsights
+      parameters:
+        - name: groupBy
+          in: query
+          schema: { type: string, enum: [jobTitle, department], default: jobTitle }
+      responses:
+        '200':
+          description: Overall stats and one row per group, in the country's currency
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data: { $ref: '#/components/schemas/CountryInsights' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+
+components:
+  parameters:
+    Page:
+      name: page
+      in: query
+      schema: { type: integer, minimum: 1, default: 1 }
+    PageSize:
+      name: pageSize
+      in: query
+      schema: { type: integer, enum: [20, 50, 100], default: 20 }
+    Order:
+      name: order
+      in: query
+      schema: { type: string, enum: [asc, desc], default: asc }
+    CountryFilter:
+      name: country
+      in: query
+      schema: { $ref: '#/components/schemas/CountryCode' }
+    EmployeeId:
+      name: id
+      in: path
+      required: true
+      schema: { type: string, format: uuid }
+
+  responses:
+    BadRequest:
+      description: Invalid query or body (including malformed JSON)
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+          examples:
+            validation:
+              value:
+                error:
+                  code: VALIDATION_ERROR
+                  message: Some fields are invalid.
+                  details:
+                    fields:
+                      salaryMinor: Salary must be greater than 0.
+            salaryNeededForNewCurrency:
+              value:
+                error:
+                  code: VALIDATION_ERROR
+                  message: Some fields are invalid.
+                  details:
+                    fields:
+                      salaryMinor: Enter the salary in the new country's currency.
+            sortRequiresCountry:
+              value:
+                error:
+                  code: SORT_REQUIRES_COUNTRY
+                  message: Filter by a country to sort by salary.
+    NotFound:
+      description: Unknown employee or country
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+          example:
+            error: { code: NOT_FOUND, message: Employee not found. }
+    EmailTaken:
+      description: Email already used by another employee
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+          example:
+            error:
+              code: EMAIL_TAKEN
+              message: This email is already used by another employee.
+              details:
+                fields:
+                  email: This email is already used by another employee.
+
+  schemas:
+    CountryCode:
+      type: string
+      pattern: '^[A-Z]{2}$'
+      examples: [IN]
+    CurrencyCode:
+      type: string
+      pattern: '^[A-Z]{3}$'
+      examples: [INR]
+    Money:
+      type: object
+      required: [amountMinor, currency]
+      properties:
+        amountMinor:
+          type: integer
+          description: Amount in the currency's minor units (paise, cents).
+        currency: { $ref: '#/components/schemas/CurrencyCode' }
+    UsdMoney:
+      allOf:
+        - $ref: '#/components/schemas/Money'
+        - type: object
+          properties:
+            currency: { const: USD }
+    Ref:
+      type: object
+      required: [id, name]
+      properties:
+        id: { type: integer }
+        name: { type: string }
+    CountryRef:
+      type: object
+      required: [code, name]
+      properties:
+        code: { $ref: '#/components/schemas/CountryCode' }
+        name: { type: string }
+    Country:
+      type: object
+      required: [code, name, currency]
+      properties:
+        code: { $ref: '#/components/schemas/CountryCode' }
+        name: { type: string }
+        currency:
+          type: object
+          required: [code, minorUnit]
+          properties:
+            code: { $ref: '#/components/schemas/CurrencyCode' }
+            minorUnit: { type: integer, minimum: 0, maximum: 3 }
+    DepartmentWithTitles:
+      allOf:
+        - $ref: '#/components/schemas/Ref'
+        - type: object
+          required: [jobTitles]
+          properties:
+            jobTitles:
+              type: array
+              items: { $ref: '#/components/schemas/Ref' }
+    Status:
+      type: string
+      enum: [active, inactive]
+    StatusUpdate:
+      type: object
+      required: [status]
+      properties:
+        status: { $ref: '#/components/schemas/Status' }
+      additionalProperties: false
+
+    EmployeeSummary:
+      type: object
+      description: One row of the Employees list.
+      required: [id, fullName, email, jobTitle, department, country, salary, status]
+      properties:
+        id: { type: string, format: uuid }
+        fullName: { type: string }
+        email: { type: string, format: email }
+        jobTitle: { $ref: '#/components/schemas/Ref' }
+        department: { $ref: '#/components/schemas/Ref' }
+        country: { $ref: '#/components/schemas/CountryRef' }
+        salary: { $ref: '#/components/schemas/Money' }
+        status: { $ref: '#/components/schemas/Status' }
+    Employee:
+      allOf:
+        - $ref: '#/components/schemas/EmployeeSummary'
+        - type: object
+          required: [hiredOn, deactivatedAt, createdAt, updatedAt]
+          properties:
+            hiredOn: { type: string, format: date }
+            deactivatedAt: { type: [string, 'null'], format: date-time }
+            createdAt: { type: string, format: date-time }
+            updatedAt: { type: string, format: date-time }
+    EmployeeResponse:
+      type: object
+      required: [data]
+      properties:
+        data: { $ref: '#/components/schemas/Employee' }
+
+    EmployeeFields:
+      type: object
+      description: |
+        Writable fields. Currency is not accepted; it is derived from countryCode.
+        Normalisation: fullName is trimmed; email is trimmed and lower-cased before saving.
+        The department is not sent: it comes from the job title.
+        Rules: fullName 1–100 chars after trimming; email unique (case-insensitive), max 254 chars;
+        jobTitleId and countryCode must exist; salaryMinor is a positive integer no larger than
+        1,000,000,000 major units; hiredOn on or after 1970-01-01 and not in the future.
+      properties:
+        fullName: { type: string, minLength: 1, maxLength: 100 }
+        email: { type: string, format: email, maxLength: 254 }
+        jobTitleId: { type: integer, minimum: 1 }
+        countryCode: { $ref: '#/components/schemas/CountryCode' }
+        salaryMinor: { type: integer, minimum: 1 }
+        hiredOn: { type: string, format: date }
+      additionalProperties: false
+    EmployeeCreate:
+      allOf:
+        - $ref: '#/components/schemas/EmployeeFields'
+      required: [fullName, email, jobTitleId, countryCode, salaryMinor, hiredOn]
+    EmployeeUpdate:
+      allOf:
+        - $ref: '#/components/schemas/EmployeeFields'
+      minProperties: 1
+
+    PageMeta:
+      type: object
+      required: [page, pageSize, total, totalPages]
+      properties:
+        page: { type: integer, minimum: 1 }
+        pageSize: { type: integer, enum: [20, 50, 100] }
+        total: { type: integer, minimum: 0, description: Rows matching the filters }
+        totalPages: { type: integer, minimum: 0 }
+    EmployeeListMeta:
+      allOf:
+        - $ref: '#/components/schemas/PageMeta'
+        - type: object
+          required: [statusCounts]
+          properties:
+            statusCounts:
+              type: object
+              description: Active and inactive counts for the current filters, ignoring `status`.
+              required: [active, inactive]
+              properties:
+                active: { type: integer, minimum: 0 }
+                inactive: { type: integer, minimum: 0 }
+    RatesMeta:
+      type: object
+      required: [ratesAsOf]
+      properties:
+        ratesAsOf:
+          type: string
+          format: date
+          description: Date of the fixed exchange rates used for every USD figure in the response.
+
+    PayStats:
+      type: object
+      description: Stats in one currency. All amounts are null when headcount is 0.
+      required: [headcount, min, median, average, max]
+      properties:
+        headcount: { type: integer, minimum: 0 }
+        min: { oneOf: [{ $ref: '#/components/schemas/Money' }, { type: 'null' }] }
+        median: { oneOf: [{ $ref: '#/components/schemas/Money' }, { type: 'null' }] }
+        average:
+          description: Rounded to the nearest minor unit.
+          oneOf: [{ $ref: '#/components/schemas/Money' }, { type: 'null' }]
+        max: { oneOf: [{ $ref: '#/components/schemas/Money' }, { type: 'null' }] }
+    Summary:
+      type: object
+      required: [activeEmployees, countries, departments, totalPayUsd, ratesAsOf]
+      properties:
+        activeEmployees: { type: integer }
+        countries: { type: integer }
+        departments: { type: integer }
+        totalPayUsd: { $ref: '#/components/schemas/UsdMoney' }
+        ratesAsOf: { type: string, format: date }
+    CountryPay:
+      allOf:
+        - $ref: '#/components/schemas/PayStats'
+        - type: object
+          required: [country, currency, medianUsd]
+          properties:
+            country: { $ref: '#/components/schemas/CountryRef' }
+            currency: { $ref: '#/components/schemas/CurrencyCode' }
+            medianUsd:
+              oneOf: [{ $ref: '#/components/schemas/UsdMoney' }, { type: 'null' }]
+    DepartmentPayUsd:
+      type: object
+      required: [department, headcount, medianUsd, totalUsd]
+      properties:
+        department: { $ref: '#/components/schemas/Ref' }
+        headcount: { type: integer, minimum: 0 }
+        medianUsd: { oneOf: [{ $ref: '#/components/schemas/UsdMoney' }, { type: 'null' }] }
+        totalUsd: { $ref: '#/components/schemas/UsdMoney' }
+    GroupPay:
+      allOf:
+        - $ref: '#/components/schemas/PayStats'
+        - type: object
+          required: [group, smallSample]
+          properties:
+            group: { $ref: '#/components/schemas/Ref' }
+            smallSample:
+              type: boolean
+              description: True when headcount is below 3.
+    CountryInsights:
+      type: object
+      required: [country, currency, groupBy, overall, groups]
+      properties:
+        country: { $ref: '#/components/schemas/CountryRef' }
+        currency: { $ref: '#/components/schemas/CurrencyCode' }
+        groupBy: { type: string, enum: [jobTitle, department] }
+        overall: { $ref: '#/components/schemas/PayStats' }
+        groups:
+          type: array
+          description: Ordered by median, highest first. Empty when the country has no active employees.
+          items: { $ref: '#/components/schemas/GroupPay' }
+
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code:
+              type: string
+              enum: [VALIDATION_ERROR, SORT_REQUIRES_COUNTRY, NOT_FOUND, EMAIL_TAKEN, INTERNAL_ERROR]
+            message:
+              type: string
+              description: Plain-language message safe to show to the user.
+            details:
+              type: object
+              properties:
+                fields:
+                  type: object
+                  description: Field name → message, shown under the matching form field.
+                  additionalProperties: { type: string }
