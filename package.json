@@ -1,0 +1,18 @@
+{
+  "name": "acme-salary-management",
+  "private": true,
+  "description": "Salary management for ACME's HR Manager (Incubyte assessment)",
+  "workspaces": [
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  }
+}
