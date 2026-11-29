@@ -28,3 +28,4 @@ Selected prompts per step, in the same order as the Git history. Each entry reco
 - [03 – UI library](prompts/03-ui-library.md)
 - [04 – Data model](prompts/04-data-model.md)
 - [05 – API contract](prompts/05-api-contract.md)
+- [06 – Architecture](prompts/06-architecture.md)
