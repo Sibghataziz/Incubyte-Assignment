@@ -1,0 +1,9 @@
+# Generated
+package-lock.json
+**/dist
+**/coverage
+**/db/migrations
+
+# Agreed design documents are not reformatted
+docs
+*.md
