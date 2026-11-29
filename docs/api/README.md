@@ -6,8 +6,10 @@ REST + JSON API between the React app and the Node/Express backend. The full mac
 
 | Topic | Rule |
 |-------|------|
-| Base path | `/api/v1` |
-| Format | JSON, `camelCase` field names; dates as `YYYY-MM-DD`, timestamps as ISO 8601 UTC |
+| Base path | `/api/v1`; `GET /health` sits outside it |
+| Format | JSON, `camelCase` field names |
+| Dates and timestamps | `hiredOn` is a plain `YYYY-MM-DD` date with no time-zone conversion and must be no later than UTC today + 1 day. Timestamps (`createdAt`, `updatedAt`, `deactivatedAt`) are stored and sent in UTC (ISO 8601); the browser converts them for display |
+| Unknown fields | Unknown fields in a request body or query string are rejected with `400 VALIDATION_ERROR` |
 | Single resource | `{ "data": { … } }` |
 | List | `{ "data": [ … ], "meta": { page, pageSize, total, totalPages, … } }` |
 | Error | `{ "error": { "code", "message", "details"? } }`; validation errors list the failing fields |
@@ -46,6 +48,7 @@ Paging and filtering always run in the database; the API never loads all rows. U
 | `GET /insights/countries` | Dashboard "Pay by country" table and USD chart | `employees`, `countries`, `exchange_rates` |
 | `GET /insights/departments` | Dashboard "Pay by department" (USD) | `employees`, `job_titles`, `departments`, `exchange_rates` |
 | `GET /insights/countries/{code}` | Country insights (stats + breakdown) | `employees`, `job_titles`, `departments` |
+| `GET /health` (outside `/api/v1`) | Hosting platform health check: `200` when the database is reachable, `503` otherwise | None (a connection check) |
 
 ## Status codes
 
@@ -57,6 +60,7 @@ Paging and filtering always run in the database; the API never loads all rows. U
 | `404` | Unknown employee ID or country code (`NOT_FOUND`) |
 | `409` | Email already used by another employee (`EMAIL_TAKEN`) |
 | `500` | Unexpected server error (`INTERNAL_ERROR`); no internals in the message |
+| `503` | `GET /health` only: the database is not reachable |
 
 ## Write rules
 - **Currency is never sent by the client.** The API sets it from the country, so it always matches.
