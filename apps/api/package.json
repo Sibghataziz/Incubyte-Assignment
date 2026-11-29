@@ -24,5 +24,8 @@
     "tsx": "^4.23.15",
     "typescript": "~6.0",
     "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "joi": "^18.3.2"
   }
 }
